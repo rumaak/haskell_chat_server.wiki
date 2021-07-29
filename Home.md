@@ -1,1 +1,2 @@
-Welcome to the haskell_chat_server wiki! See other sections for more info about the project.
+Welcome to the haskell_chat_server wiki! See other sections for more info about the project:
+- [list of features / project specification](https://github.com/rumaak/haskell_chat_server/wiki/Specification)
