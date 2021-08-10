@@ -4,7 +4,7 @@ Example usage of the application.
 First, start up the server by typing `cabal run`. Connect to the server
 from two different ports by starting two `telnet` sessions.
 
-TODO picture
+![Basic connect](https://github.com/rumaak/haskell_chat_server/blob/d4aafb6da8966ed2440034a047b51fd58236082d/docs/images/basic_connect.png)
 
 Because we didn't specify any custom config file when running the
 application, a default config file is used - `server_conf/rooms_default.conf`.
