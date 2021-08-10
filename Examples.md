@@ -12,25 +12,25 @@ According to the default config file the server runs offers two rooms,
 namely `room1` and `room2` with corresponding passwords. We are going to join
 `room1` from both `telnet` sessions.
 
-TODO picture
+![Basic credentials](https://github.com/rumaak/haskell_chat_server/blob/d4aafb6da8966ed2440034a047b51fd58236082d/docs/images/basic_credentials.png)
 
 Now we can type some messages from either session and see that they are
 also sent to the other currently joined user. We can end either session
 by hitting `ctrl+c`.
 
-TODO picture
+![Basic messages](https://github.com/rumaak/haskell_chat_server/blob/d4aafb6da8966ed2440034a047b51fd58236082d/docs/images/basic_messages.png)
 
 ### Room exclusivity
 Similar to the previous case, we start up the server and join it from two
 different `telnet` sessions. But this time, we are going to join different
 rooms.
 
-TODO picture
+![Exclusive connect](https://github.com/rumaak/haskell_chat_server/blob/d4aafb6da8966ed2440034a047b51fd58236082d/docs/images/exclusive_connect.png)
 
 We can type several messages in either session to see that the messages can
 indeed be read only in the room the user has joined.
 
-TODO picture
+![Exclusive messages](https://github.com/rumaak/haskell_chat_server/blob/d4aafb6da8966ed2440034a047b51fd58236082d/docs/images/exclusive_messages.png)
 
 ### Message memory
 Aside from room name and password there is a third parameter for each room
@@ -41,12 +41,12 @@ connected to the given room.
 We start up the server, connect from single `telnet` session to the first
 room and issue at least five messages.
 
-TODO picture
+![Memory send](https://github.com/rumaak/haskell_chat_server/blob/d4aafb6da8966ed2440034a047b51fd58236082d/docs/images/memory_send.png)
 
 After connecting to the same room from a different `telnet` session we can
 see last 5 messages that were sent to the given room.
 
-TODO picture
+![Memory receive](https://github.com/rumaak/haskell_chat_server/blob/d4aafb6da8966ed2440034a047b51fd58236082d/docs/images/memory_receive.png)
 
 The same behavior can be replicated with the second room, there, however,
 10 last messages are stored.
@@ -70,5 +70,5 @@ cabal run haskell-chat-server "server_conf/custom.conf"
 Upon connecting to the server we can see the room we specified and check
 that it works as intended.
 
-TODO picture
+![Custom config](https://github.com/rumaak/haskell_chat_server/blob/d4aafb6da8966ed2440034a047b51fd58236082d/docs/images/custom_conf.png)
 
