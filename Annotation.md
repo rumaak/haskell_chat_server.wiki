@@ -1,0 +1,1 @@
+In this project, we attempt to create a simple chat server using Haskell. Some basic properties of a chat server are available, such as rooms with passwords (which the owner of the server can customize) and user nicknames.
